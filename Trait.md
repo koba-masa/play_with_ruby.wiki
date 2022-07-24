@@ -28,10 +28,12 @@ FactoryBot.define do
 
     trait :sapporo do
        city_name { '札幌市' }
+       full_address { "#{name}{city_name}" }
     end
 
     trait :hakodate do
        city_name { '函館市' }
+       full_address { "#{name}{city_name}" }
     end
   end
 end
